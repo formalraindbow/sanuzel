@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Санузел: что покупаем</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Подборка сантехники и техники для небольшого санузла с ванной: ванна 180 на 80, подвесной унитаз и инсталляция, стиральная и сушильная машины колонной, смесители, полотенцесушитель и тумба. По каждой категории — выбранный вариант, запасной и остальные найденные, с фото, ценами, плюсами и минусами и ссылками на магазины. Похоже на сравнительный каталог или подборку покупок.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ece5da,#191714);--card:light-dark(#fbf8f3,#24211d);--ink:light-dark(#1d1a17,#efe9e1);--mute:light-dark(#6b645b,#a69d92);--line:light-dark(#d8cfc2,#3a352f);--oak:light-dark(#8a5a2b,#d9a066);--sage:light-dark(#566a4c,#9fb592);--red:light-dark(#a3362a,#e07a6c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--oak)}
+h1,h2{font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,48px);align-items:center}
+.lead{font-size:18px;max-width:34em;margin:16px 0 0}
+.total{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px}
+.total b{display:block;font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--oak);line-height:1}
+.total span{color:var(--mute);font-size:14px}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.shelf figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;aspect-ratio:1;position:relative}
+.shelf figure:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.shelf img{width:100%;height:100%;object-fit:contain}
+.shelf figcaption{position:absolute;left:8px;bottom:8px;background:#1d1a17cc;color:#fff;font-size:13px;padding:2px 8px;border-radius:8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;padding:10px 14px;border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--oak);outline-offset:2px}
+.scroll{overflow-x:auto}
+.open{background:var(--card);border-radius:16px;padding:18px 20px;margin-top:22px;border:1px solid var(--line)}
+.open h3{margin:0 0 6px;font-size:18px}
+.open ul{margin:0;padding-left:20px}
+section.cat{border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline}
+.note{color:var(--mute);margin:8px 0 0;max-width:60em}
+.pick{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:0;background:var(--card);border-radius:18px;overflow:hidden;margin-top:22px;border:2px solid var(--oak)}
+.pick .ph{background:#fff;display:flex;align-items:center;justify-content:center;min-height:240px}
+.pick .ph img{width:100%;height:100%;max-height:420px;object-fit:contain}
+.pick .ph.two{gap:4px}.pick .ph.two img{width:50%}
+.pick.noimg{grid-template-columns:minmax(0,1fr)}
+.pick .tx{padding:20px 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:14px}
+.c{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.c.alt{border:2px solid var(--sage)}
+.c .ph{background:#fff;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.c .ph img{width:100%;height:100%;object-fit:contain}
+.c .tx{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.role{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--line);color:var(--ink);align-self:flex-start}
+.r-take{background:var(--oak);color:var(--card)}.r-alt{background:var(--sage);color:var(--card)}
+h4{margin:2px 0 0;font-size:19px;line-height:1.2}
+.pick h4{font-size:clamp(21px,2.4vw,27px)}
+.price{font-size:22px;font-weight:800}
+.pick .price{font-size:30px}
+.where{color:var(--mute);font-size:14px}
+.spec{font-size:15px;margin:0}
+.pm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:4px}
+.c .pm{grid-template-columns:minmax(0,1fr)}
+.pm ul{margin:0;padding-left:0;list-style:none;font-size:15px}
+.pm li{padding-left:22px;position:relative;margin:3px 0}
+.pm .p li::before{content:"+";position:absolute;left:4px;color:var(--sage);font-weight:800}
+.pm .m li::before{content:"−";position:absolute;left:4px;color:var(--red);font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:auto;padding-top:6px}
+.links a{padding:6px 0}
+.out{margin-top:18px;background:var(--card);border-radius:16px;border:1px dashed var(--line);padding:14px 18px}
+.out h3{margin:0 0 6px;font-size:16px}
+.out ul{margin:0;padding-left:20px;font-size:15px;color:var(--mute)}
+.out b{color:var(--ink);font-weight:600}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:820px){.top,.pick{grid-template-columns:minmax(0,1fr)}.pm{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap top">
+ <div>
+  <h1>Санузел: что покупаем</h1>
+  <p class="lead">По каждой позиции — мой выбор, запасной вариант и всё остальное, что нашлось под наши размеры: ванна 180 × 80, тумба 60, шкаф под стирку 64 × 67, короб инсталляции 25, полотенцесушитель до 60. Цены — Москва, 15–16 декабря 2026, по карточкам магазинов.</p>
+  <div class="total">
+   <div><b>≈ 291 тыс. ₽</b><span>всё «берём», без тумбы и доставки</span></div>
+   <div><b>2 решения</b><span>осталось: мат или глянец, какая ванна</span></div>
+  </div>
+ </div>
+ <div class="shelf" id="shelf"></div>
+</div></header>
+<nav><div class="scroll" id="nav"></div></nav>
+<div class="band" style="padding-bottom:0"><div class="wrap">
+ <div class="open">
+  <h3>Что решить</h3>
+  <ul>
+   <li><b>Мат или глянец</b> — у ванны и унитаза. Моё — глянец: мат держит известь и налёт, его нельзя полировать и мыть хлоркой и кислотой.</li>
+   <li><b>Ванна</b> — EDISS «Элина» за ≈ 42–46 тыс. или Delice Bravo за ≈ 70 тыс. с ножками и сливом. Моё — «Элина», но при приёмке её надо проверять уровнем.</li>
+   <li><b>Тумба</b> — у мебельщика (ровно 90, те же фасады, что у шкафа колонны) или готовая Teymi Laina за 18 тыс. с верхом 85.</li>
+  </ul>
+ </div>
+</div></div>
+<main id="cats"></main>
+<section class="band" id="net"><div class="wrap">
+ <h2>Чего мы не видели</h2>
+ <div class="grid">
+  <div class="out" style="margin:0"><h3>Закрытые магазины</h3><ul><li>Яндекс Маркет, Сантехника-Онлайн и ВсеИнструменты — капча или блокировка; цены и отзывы оттуда почти не сравнивали.</li><li>DNS заблокировал после серии запросов: цены Beko, Indesit и DEXP там не сняты.</li></ul></div>
+  <div class="out" style="margin:0"><h3>Качество</h3><ul><li>Независимых отзывов на конкретные модели мало во всех категориях; статистики ремонтов по брендам нет.</li><li>«Лучший» здесь значит «лучший из найденного», а не доказанный.</li></ul></div>
+  <div class="out" style="margin:0"><h3>Как искали</h3><ul><li>Первый быстрый проход, потом разбор рынка по каждой категории: всё, что проходит по размерам, цены в нескольких магазинах, отзывы, жалобы, гарантия.</li><li>По ванне — ещё слепая проверка, без подсказанных марок.</li></ul></div>
+ </div>
+ <p class="note">Фото — с сайтов производителей и магазинов.</p>
+</div></section>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const R={take:['берём','r-take'],alt:['запасной','r-alt'],matte:['если мат','r-alt'],var:['вариант',''],eco:['дешевле',''],q:['лучше по качеству','']};
+const C=[
+{id:'vanna',t:'Ванна',note:'180 × 80, литьевой мрамор, высота с ножками ≈ 60, слив у торца. Под неё стена вдоль ванны — не меньше 182 по штукатурке: ванна бывает длиннее на 6–10 мм, нужен зазор 3–5 мм под герметик, плитку на борт не кладут.',
+ items:[
+ {r:'take',img:'ediss-elina',n:'EDISS «Элина» 180 × 80, глянец',p:'≈ 42–46 тыс. ₽',w:'Яндекс Маркет 42 208 с Яндекс Пэй (49 079 без); Ваннарум 46 350',s:'Литьевой мрамор, допуск ±1 см, высота 55–63, слив в ногах, 105–115 кг, ножки в комплекте, гарантия 10 лет.',
+  pl:['самая дешёвая из нормальных 180 × 80','гарантия 10 лет — больше почти всех','больше всех отзывов: Ozon 4,9 по 1 536 на все «Элины»'],
+  mi:['в отзывах длиннее заявленного на 6–10 мм, бывает кривой уклон к сливу и сколы при доставке','глянец на Маркете — 4,6 по 84, около 9 % плохих оценок','слепая проверка не поставила её в лучшие по качеству','независимых отзывов нет'],
+  l:[['Яндекс Маркет','https://market.yandex.ru/card/vanna-iz-lityevogo-mramora-ediss-elina-1800kh800mm-nozhki-v-komplekte/103211669391'],['EDISS','https://ediss-russia.ru/product/elina-180-80']]},
+ {r:'alt',img:'delice-bravo',n:'Delice Bravo 180 × 80, глянец',p:'≈ 66 тыс. ₽ + ножки и слив',w:'sanok.ru 65 600; матовая — 82 000',s:'103 кг, заявлено покрытие 2,5 мм, гарантия 3 года. На фото — версия с ручками.',
+  pl:['самое толстое заявленное покрытие из всех','тяжёлая и жёсткая — 103 кг'],
+  mi:['гарантия всего 3 года','отзывов единицы','матовая Bravo бывает только с ручками','где делают — источники расходятся (Франция или Россия); слив — «сбоку», уточнить'],
+  l:[['sanok.ru','https://sanok.ru/delice/bravo']]},
+ {r:'matte',img:'ediss-elina',n:'EDISS «Элина» 180 × 80, мат (EL-1880M)',p:'48 850 ₽',w:'Ваннарум; Ozon 51 002 с картой (56 669 без)',s:'То же, что глянцевая, но матовая и внутри, и снаружи. У артикула EL-1880 мат только снаружи.',
+  pl:['на Ozon у матовой 4,8 по 35, ни одной плохой оценки','бархатистая, «каменная» на ощупь'],
+  mi:['мат сильнее держит известь и красители','полировать нельзя — царапины восстанавливает мастер шлифовкой','в отзывах — мат царапается'],
+  l:[['Ваннарум','https://vannarum.ru/vanna-iz-litevogo-mramora-ediss-elina-180-80-matovaya/'],['Ozon','https://www.ozon.ru/product/vanna-iz-litevogo-mramora-ediss-elina-matovaya-1800h800-v-komplekte-nozhki-3167212260/']]},
+ {r:'var',img:'delice-triumph',n:'Delice Triumph 180 × 80, мат',p:'69 000 ₽ + ножки 5 000',w:'Ваннарум; 85 000 у других',s:'110 кг, стенка 18 мм, покрытие 2,5 мм, высота 60,5–64, гарантия 5 лет.',
+  pl:['толщина стенки и покрытия раскрыта','гарантия 5 лет'],mi:['на ≈ 25 тыс. дороже «Элины» под ключ','отзывов на матовую нет'],
+  l:[['Ваннарум','https://vannarum.ru/vanna-iz-litevogo-mramora-delice-triumph-180kh80-matovaya-dlr330012-m/']]},
+ {r:'var',img:'massimo-lara',n:'Massimo Avanti LARA 180 × 80, мат',p:'46 720 ₽ + доставка 6–22 тыс.',w:'Ozon (из Симферополя)',s:'115 кг, стенка 16–18 мм, высота 59, гарантия 10 лет.',
+  pl:['самые чистые отзывы: 4,9 по 382, одна оценка 2★','гарантия 10 лет'],mi:['везут из Крыма: 6 340 до пункта выдачи или 22 000 курьером','пластиковые ножки — в одном отзыве их вдавило','где слив — не указано'],
+  l:[['Ozon','https://www.ozon.ru/product/vanna-iz-litevogo-mramora-massimo-avanti-lara-matovaya-180h80-v-komplekte-nozhki-5926963599/']]},
+ {r:'var',img:'marmo-luchia',n:'Marmo Bagno Лучия 180 × 80, глянец',p:'43 500 ₽',w:'Ваннарум; 50 700–62 000 у других',s:'Высота 58, 110 кг, стенка 15 мм. Гарантия 2 или 5 лет — источники расходятся.',
+  pl:['дёшево','Яндекс Карты: 4,7 по 87'],mi:['жалобы на геометрию и трещины прямо в упаковке','производитель прямо запрещает класть плитку на борт'],
+  l:[['Ваннарум','https://vannarum.ru/vanna-iz-litevogo-mramora-marmo-bagno-luchiya-18080/']]},
+ {r:'var',img:'fema-victoria',n:'Фэма Виктория 180 × 80, глянец',p:'47 978 ₽',w:'Лемана Про',s:'Высота 59,5, 110 кг, стенка 18–20 мм, ножки в комплекте, слив в ногах.',
+  pl:['толстая стенка','ножки в комплекте'],mi:['гарантия 1–5 лет — у разных продавцов по-разному','независимых отзывов нет'],
+  l:[['Лемана Про','https://lemanapro.ru/product/pryamougolnaya-vanna-fema-stil-viktoriya-180-litevoy-mramor-180x80sm-90602068/']]},
+ {r:'var',img:'ediss-eliza',n:'EDISS «Элиза» 180 × 80, глянец',p:'44 000 ₽',w:'Ваннарум; 48 830–51 800 у других',s:'Стенка 15 мм, 110 кг, ножки в комплекте, слив в ногах.',
+  pl:['слепая проверка поставила её в тройку по цене и качеству'],mi:['высота с опорами 67 — выше нашего 60','гарантия 5 или 10 лет — магазины пишут по-разному','независимых отзывов нет'],
+  l:[['Ваннарум','https://vannarum.ru/vanna-iz-litevogo-mramora-ediss-eliza-180-80-m018080/']]},
+ {r:'q',img:'',n:'Salini Orlanda 180 × 80, глянец',p:'≈ 120 тыс. ₽',w:'сайт Salini, top-santehnika',s:'Единственные, кто раскрывает покрытие: 0,8 мм, английский гелькоут. Гарантия 10 лет, сервис реставрации.',
+  pl:['лучшая по качеству из того, что можно проверить','10 лет гарантии'],mi:['втрое дороже «Элины»','в отзывах — тяжёлый разбор гарантийных случаев','с 2027 года мат у Salini снимают'],l:[]},
+ {r:'var',img:'',n:'Kaldewei Saniform Plus, сталь, глянец',p:'40 068 ₽',w:'Яндекс Маркет',s:'Эмалированная сталь 3,5 мм, 55 кг, высота 55–58, слив у торца. Не литьевой мрамор.',
+  pl:['дешевле всех и стабильная по размерам','эмаль твёрже гелькоута'],mi:['вода остывает быстрее, шумит при наполнении','скол эмали ржавеет и чинится заметной заплаткой','родители хотели литьевой мрамор'],
+  l:[['Яндекс Маркет','https://market.yandex.ru/card/stalnaya-vanna-kaldewei-saniform-plus-180x80-112800010001581470000000-s-nozhkami/103212698646']]}],
+ out:[['Эстет (Дельта, Альфа, Честер)','на отзовике 2,6 из 5: углы гуляют на 7–15 мм, а под экран в плитке это критично; гарантия 2 года'],['Astra-Form Нейт','борт 65,5–68 при нашем 60; на отзовике 3,7 из 5, трещины'],['Эстет Стелла','слив по центру'],['Astra-Form Solid, Salini S-Stone','это не литьевой мрамор'],['Taliente Bolseno Matt','77 600, гарантия 2 года'],['ESSE','худшие отзывы при обещанных 10 годах гарантии']]},
+{id:'unitaz',t:'Унитаз',note:'Подвесной, безободковый, с микролифтом, длина до 55. Дизайнер советовала Wasserkraft матовый. Если ванну берём глянцевой — унитаз тоже стоит взять глянцевый: мат нельзя мыть хлоркой и кислотой. Глянцевые мы ещё не искали.',
+ items:[
+ {r:'take',img:'wk-h003m',n:'Wasserkraft H003M, белый матовый',p:'31 341 ₽',w:'Ozon, магазин Wasserkraft, с картой (34 823 без); сайт бренда 32 990',s:'51,5 × 36 × 38,6, смыв «торнадо», тонкое сиденье с микролифтом, гарантия 10 лет, шпильки 180 мм.',
+  pl:['совет дизайнера, и за те же деньги матового лучше не нашлось','круглая форма лучше сочетается со смесителями Uno','на 950 ₽ дешевле H004M'],
+  mi:['отзыв всего один','мат — только нейтральная химия, иначе не гарантия','мат ли внутри чаши — не указано'],
+  l:[['Ozon','https://www.ozon.ru/product/unitaz-podvesnoy-wasserkraft-h003m-belyy-matovyy-6120450967/'],['Wasserkraft','https://wasserkraft.ru/catalog/h003m-podvesnoj-unitaz']]},
+ {r:'alt',img:'aqueduto-ovo',n:'Aqueduto Ovo Tornado, белый матовый',p:'25 110 ₽',w:'santehnika-tut; Лемана 27 900',s:'52,5 × 36, «торнадо», микролифт, шпильки 180, гарантия 15 лет.',
+  pl:['на 6 тыс. дешевле при тех же размерах','гарантия 15 лет'],mi:['отзывов ноль','где делают — не указано (бренд «из Португалии»)'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/unitaz-podvesnoy-aqueduto-ovo-tornado-ovot2120-tsvet-belyy-matovyy-s-sidenem-mikrolift/']]},
+ {r:'var',img:'wk-h004m',n:'Wasserkraft H004M, белый матовый',p:'32 291 ₽',w:'Ozon, магазин Wasserkraft',s:'51,5 × 36 × 37,9, прямоугольная форма, остальное как у H003M.',pl:['то же качество'],mi:['дороже H003M','угловатая форма хуже с округлыми Uno'],
+  l:[['Ozon','https://www.ozon.ru/product/unitaz-podvesnoy-wasserkraft-h004m-belyy-matovyy-6120404469/']]},
+ {r:'var',img:'',n:'AM.PM Func, белый матовый',p:'35 593 ₽',w:'Ozon',s:'49 × 35,5, «торнадо», шпильки 180, на фарфор 25 лет.',pl:['25 лет гарантии и сервис по всей стране'],mi:['короче (49 вместо 51,5)','отзыв один'],
+  l:[['Ozon','https://www.ozon.ru/product/unitaz-podvesnoy-am-pm-func-c8f1900mwsc-belyy-matovyy-5010146024/']]},
+ {r:'eco',img:'abber-bequem',n:'Abber Bequem, белый матовый',p:'17 850 ₽',w:'santehnika-tut; на Ozon 28 337',s:'49 × 36, каскадный смыв, гарантия 10 лет.',pl:['почти вдвое дешевле Wasserkraft'],mi:['отзывов ноль','каскадный смыв, а не «торнадо»'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/unitaz-podvesnoy-abber-bequem-ac1102mw-belyy-matovyy-s-sidenem-mikrolift/']]}],
+ out:[['Duravit D-Neo, Laufen Sonar','настоящий европейский мат, но ≈ 55 и ≈ 79 тыс. с сиденьем'],['WeltWasser Merzbach','9 900; у соседней модели 3,3 из 5, колено торчит на 2–3 см'],['Grossman Fly','8 200, каскадный смыв, отзывов нет'],['V&B Subway 3.0, Roca Inspira','длиннее 55'],['AM.PM FlashClean','снят с поставок, в отзывах «безумно шумный смыв»']]},
+{id:'install',t:'Инсталляция и клавиша',note:'Рама шириной 50, в короб глубиной 25. Клавиша — матовый никель, как смесители.',
+ items:[
+ {r:'take',img:'',n:'Grohe Rapid SL 38772001 + клавиша Grohe 38732EN0',p:'26 320 ₽',w:'рама в Лемане 21 299 (на Ozon 18 447 — продаёт не бренд); клавиша на Ozon 5 021',s:'Набор 3 в 1, бачок GD2, клавиша Skate Cosmopolitan в брашированном никеле. Держит шпильки 180 и 230 — подходит к H003M.',
+  pl:['проверенная рама, запчасти и мастера есть везде','набор с клавишей дешевле голой рамы','никель Grohe ближе всего к никелю Boheme'],
+  mi:['глубина: в одной карточке 23 см, в других 13–15 — проверить по инструкции','замена клапанов через окно клавиши не подтверждена','на Ozon есть подделка клавиши «38732ENO» с буквой O'],
+  l:[['Лемана Про','https://lemanapro.ru/product/installyaciya-dlya-unitaza-grohe-rapid-sl38772001-92457695/'],['клавиша, Ozon','https://www.ozon.ru/product/knopka-smyva-grohe-skate-cosmopolitan-satin-nikel-38732en0-2699312280/']]},
+ {r:'alt',img:'alca-am101',n:'Alca AM101/1120 + клавиша M57-N-M',p:'26 127 ₽',w:'рама santehnika-tut 19 999; клавиша Ozon 6 128',s:'Глубина 12,5 — встанет в короб с запасом. Клавиша — никель матовый.',pl:['тонкая рама, если Grohe не влезет','клавиша в нужном цвете'],mi:['сервис через окно клавиши не подтверждён'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/installyatsiya-dlya-unitaza-alcaplast-sadromodul-am101-1120-3-1-ru-m71-0001-s-klavishey-smyva-khrom/'],['клавиша, Ozon','https://www.ozon.ru/product/alcaplast-thin-knopka-upravleniya-dlya-skrytyh-sistem-installyatsii-nikel-matovyy-m57-n-m-5586166841/']]},
+ {r:'q',img:'geberit-duofix',n:'Geberit Duofix + Sigma01 хром матовый',p:'36 797 ₽',w:'santehnika-tut: рама 28 556, клавиша 8 241',s:'Глубина 12. Клапаны меняются через окно клавиши без инструмента — это в паспорте. Запчасти обещают 50 лет.',
+  pl:['единственная, где обслуживание без вскрытия короба подтверждено'],mi:['хром матовый холоднее никеля Boheme','Geberit с 2022 года приостановил бизнес в РФ — много подделок, артикул сверять'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/installyatsiya-dlya-unitaza-geberit-duofix-111-950-00-6-bez-klavishi-smyva/']]},
+ {r:'var',img:'tece-now',n:'TECEbase 2.0 + клавиша TECEnow хром матовый',p:'28 153 ₽',w:'Ozon 18 919 (набор 4 в 1); клавиша santehnika-tut 9 234',s:'Глубина 15–16.',pl:['известная немецкая рама'],mi:['сервис через окно клавиши не указан','хром, не никель'],
+  l:[['Ozon','https://www.ozon.ru/product/installyatsiya-dlya-podvesnogo-unitaza-tecebase-2-0-s-knopkoy-smyva-tecenow-hrom-glyantsevyy-4546562913/']]},
+ {r:'var',img:'',n:'Wasserkraft Aller с клавишей, никель матовый',p:'35 330 ₽',w:'Лемана Про',s:'Глубина 16,5, клавиша в комплекте, всё одного бренда.',pl:['один бренд с унитазом'],mi:['Китай, производитель клапанов не указан','на 9 тыс. дороже Grohe с клавишей'],
+  l:[['Лемана Про','https://lemanapro.ru/product/installyaciya-dlya-unitaza-wasserkraft-10tlt010mebn01-91745632/']]}],
+ out:[['AM.PM Expert','глубина 23 по карточке — впритык к коробу'],['Cersanit Aqua 50','глубина 30'],['Cersanit Titan 50 + Blick','13 278 + 2 196, но совместимость клавиши не подтверждена, клавиша — белый пластик']]},
+{id:'stirka',t:'Стиральная и сушильная',note:'Колонной в шкафу 64 × 67: ширина 60, глубина с люком до 62–64, сушилка с тепловым насосом, фирменный комплект для колонны. Фото не даём: все одинаковые белые коробки.',
+ items:[
+ {r:'take',img:'',n:'Hisense WF1I8042BWP/C + DH1I800UW2E/C + WZ000T10W',p:'81 880 ₽',w:'официальный магазин Hisense на Ozon, с картой Ozon (≈ 86 тыс. без); в DNS 81 997',s:'8 + 8 кг, отжим 1400, инвертор, тепловой насос на R290. Корпус 51 см, с люком ≈ 54. Шум 72 / 64 дБ. Колонна 172 см.',
+  pl:['самый мелкий корпус — в шкафу много места','у официального магазина на маркетплейсе гарантия 5 лет','отзывы: стиральная 4,9 по 79, сушилка 4,7 по 30'],
+  mi:['сервис в Москве слабый, есть жалобы на долгий ремонт — поэтому брать только у официального магазина','глубина с люком не подтверждена документами'],
+  l:[['сушилка, Ozon','https://www.ozon.ru/product/sushilnaya-mashina-hisense-dh1i800uw2e-c-8-kg-15-programm-klass-a-dezinfektsiya-odezhdy-sushka-za-30-4684812132/'],['стиральная, Ozon','https://www.ozon.ru/product/stiralnaya-mashina-s-funktsiey-para-hisense-wf1i8042bwp-c-8-kg-1400-ob-min-16-programm-klass-a-4684230405/'],['комплект','https://www.ozon.ru/product/soedinitelnyy-element-hisense-wz000t10w-dlya-montazha-sushilnoy-mashiny-v-kolonnu-na-5469576962/']]},
+ {r:'alt',img:'',n:'Midea MF01814BS47/W + MD0180BH60/W + MSKK-W02',p:'75 647 ₽',w:'DNS, при покупке трёх позиций комплектом −15 %',s:'8 + 8 кг, 1400. Сушилка 53,5 см корпус, 60 — с выступами. Гарантия 2 года, на мотор стиральной 10 лет.',
+  pl:['самая дешёвая подтверждённая пара','у сушилки лучшая статистика DNS: 99,65 % без обращений в сервис'],mi:['гарантия 2 года, а не 5','сушилка глубже всех — запас в шкафу самый маленький','скидку комплекта проверить в корзине'],
+  l:[['DNS','https://www.dns-shop.ru/product/7e3277702c8d809f/susilnaa-masina-midea-md0180bh60w-belyj/']]},
+ {r:'var',img:'',n:'Indesit BWSE 8129X + IAS3825',p:'≈ 77–80 тыс. ₽',w:'Ozon; в DNS может быть дешевле — не проверено',s:'8 + 8 кг, отжим 1200, сушилка 54,5 с люком.',pl:['в DNS со скидкой за комплект может выйти 65–70 тыс.'],mi:['гарантия 1 год','коллекторный мотор сушилки, конденсатор чистить руками','комплект не фирменный'],
+  l:[['Ozon','https://www.ozon.ru/product/sushilnaya-mashina-indesit-ias3825-3789874715/']]},
+ {r:'var',img:'',n:'Beko B3WFR482W + B3T68230',p:'цена не снята',w:'DNS (заблокировал)',s:'8 + 8 кг, 1200, сушилка 54,3 с выступами.',pl:['DNS 4,79 по 224, 99,63 % без обращений в сервис'],mi:['отжим 1200, сушка громче (65 дБ)','цену проверить руками'],l:[]},
+ {r:'var',img:'',n:'Gorenje (делает Hisense)',p:'83 497 ₽',w:'DNS, готовая колонна',s:'8 кг, корпус 51–55, с люком 54–59.',pl:['тот же завод, что Hisense'],mi:['дешевле Hisense не выходит'],l:[]},
+ {r:'var',img:'',n:'Candy C43W4 + C43TD, 9 + 9 кг',p:'91 997 ₽',w:'DNS',s:'Единственная пара 9 + 9.',pl:['больше загрузка'],mi:['на 10 тыс. дороже Hisense, гарантия 12 месяцев'],l:[['DNS','https://www.dns-shop.ru/product/8da5528534e1babb/']]}],
+ out:[['Bosch WQG','64,8 с люком — шлангам остаётся 2 см'],['LG, Samsung, Haier HD90','66, 65 и 66,5 — не влезают'],['Electrolux, AEG','корпус 63,8'],['Haier X7','132 тыс.'],['Hotpoint','≈ 88 тыс. + комплект, гарантия 1 год']]},
+{id:'smes',t:'Смесители',note:'Ванна — встраиваемый на три выхода: излив, ручная лейка, тропический. Раковина — из стены. Цвет — матовый никель. Смесители уже выбраны — Boheme Uno.',
+ items:[
+ {r:'take',img:'boheme-464',img2:'boheme-465',n:'Boheme Uno 464-2-NB + 465-NB',p:'72 662 ₽',w:'sanok.ru, по акции (обычная цена 93 156)',s:'Ванна: излив 18 см, лейка-палочка, тропический Ø30 на кронштейне 40 см от стены, скрытая часть в комплекте. Раковина: из стены, излив 20 см.',
+  pl:['самый большой верхний душ и переключатель на одной накладке','по рынку явно лучшего набора с той же функцией в никеле нет','цена по акции — минимальная из найденных'],
+  mi:['отзывов ноль, тип покрытия нигде не указан','гарантия на 464-2 в одной карточке 1 год (у 465 — 5 лет) — выбить письменно','производитель картриджа не указан'],
+  l:[['464-2, sanok','https://sanok.ru/dushi-dushevie-sistemi/vstraivaemie-dushevie-sistemi/dushevaja-sistema-boheme-uno-464-2-nb-nikel-matovij'],['465, sanok','https://sanok.ru/smesiteli/dlja-rakovini/smesitel-dlja-rakovini-boheme-uno-465-nb-nikel-matovij']]},
+ {r:'alt',img:'allenbrau-set',n:'Allen Brau Priority, брашированный никель',p:'80 109 ₽',w:'santehnika-tut + sanok',s:'Покрытие PVD, картридж Kerox, металлический шланг, гарантия 5 лет. Верхний душ Ø25.',
+  pl:['единственный набор, где качество прямо задокументировано','всего на 7 тыс. дороже Boheme'],mi:['верхний душ меньше — Ø25','отзывов ноль'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/dushevaya-sistema-allen-brau-priority-5-31a11-bn-set1-tsvet-nikel-brashirovannyy/'],['раковина, sanok','https://sanok.ru/smesiteli/dlja-rakovini/smesitel-dlja-rakovini-allen-brau-priority-vstraivaemij--nikel--5-31030-bn']]},
+ {r:'eco',img:'vincea-villa',n:'Vincea Villa, брашированный никель',p:'≈ 46 тыс. ₽',w:'santehnika-tut',s:'Верхний душ Ø25 из нержавейки, излив раковины 20,3 см, гарантия 5 лет.',pl:['на 27 тыс. дешевле Boheme'],mi:['качество так же неизвестно, сделано в Китае','шланг пластиковый (по карточке на Маркете)'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/dushevaya-sistema-vincea-villa-vsfw-1vl3bn-tsvet-brashirovannyy-nikel/']]},
+ {r:'var',img:'wk-spree',n:'Wasserkraft Spree, никель матовый',p:'78 976 ₽',w:'santehnika-tut',s:'Картридж Sedal 35 мм, 5 лет на смеситель и покрытие. Переключатель — отдельной ручкой.',pl:['сервисные центры есть, гарантия расписана'],mi:['пять выводов в стене вместо трёх','покрытие в карточке — «эмаль», сомнительно'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/dushevaya-sistema-wasserkraft-spree-a1451-273-274-097-121-275-100-276-nikel-matovyy/']]}],
+ out:[['Paini Cox','≈ 93 тыс., две ручки на стене, входит ли скрытая часть — не указано'],['Boheme Spectre','81 тыс., выигрыша нет'],['Grohe Essence, Hansgrohe, AXOR','в никеле от 168 до 258 тыс.'],['Jacob Delafon, Am.Pm, Ravak','встраиваемых в никеле нет'],['Timo, Lemark, Abber','в никеле только без излива']]},
+{id:'sush',t:'Полотенцесушитель',note:'Только электрический, напротив унитаза, ширина до 60 (иначе в него упрётся дверь), скрытое подключение, тон — как у смесителей.',
+ items:[
+ {r:'take',img:'terminus-avrora-nb',n:'Terminus Аврора П8 500 × 850, никель браш',p:'32 085 ₽',w:'santehnika-tut; terminus.ru 35 650',s:'53,2 × 85, покрытие PVD, сухой кабель 120 Вт, термостат и таймер на корпусе, кабель слева или справа, гарантия 5 лет.',
+  pl:['на 17 тыс. дешевле Boheme','пульт на корпусе — гильза в стене не нужна','у серии на Ozon 4,8 по 3 410 отзывам'],
+  mi:['в отзывах на серию — «еле тёплый», у некоторых не греет одна стойка','совпадёт ли тон с никелем Boheme — проверить живым фото рядом'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/elektricheskiy-polotentsesushitel-terminus-avrora-p8-500kh850-4670078579966-tsvet-nikel-brashirovann/']]},
+ {r:'alt',img:'boheme-722',n:'Boheme Uno 722-NB 50 × 80',p:'48 961 ₽',w:'sanok.ru, по акции (обычная 62 770)',s:'175 Вт, термостат 40–60 °C, таймер до 12 ч, никель как у смесителей.',
+  pl:['тон гарантированно как у смесителей Boheme'],mi:['пульт отдельно на стене — нужна гильза в стене до штукатурки','отзывов ноль, гарантия в разных местах указана по-разному'],
+  l:[['sanok.ru','https://sanok.ru/polotencesushiteli/jelektricheskie/polotencesushitel-jelektricheskij-boheme-uno-722-nb-80x50-nikel']]},
+ {r:'eco',img:'terminus-avrora-satin',n:'Terminus Аврора П8, сатин',p:'16 389 ₽',w:'santehnika-tut',s:'Тот же корпус и электроника, что у «берём», гарантия 5 лет.',pl:['вдвое дешевле'],mi:['сатин — это шлифованная нержавейка, рядом с никелем серее'],
+  l:[['santehnika-tut','https://santehnika-tut.ru/product/elektricheskiy-polotentsesushitel-terminus-avrora-p8-500kh850-4670078563989-tsvet-satin/']]},
+ {r:'var',img:'',n:'Allen Brau Priority 7.31003-BN',p:'33 590 ₽',w:'aquanet, allenbrau.ru; Ozon 33 371',s:'47,5 × 92, нержавейка SUS304, дисплей с пультом, таймер, гарантия 3 года.',pl:['самый узкий — у двери это плюс'],mi:['термостат и сторона кабеля не подтверждены','в Москве на складе ноль, везут из Обнинска'],
+  l:[['Ozon','https://www.ozon.ru/product/polotentsesushitel-elektricheskiy-allen-brau-priority-920h475-7-31003-bn-brash-nikel-3506970570/']]},
+ {r:'var',img:'wk-abens',n:'Wasserkraft Abens, никель PVD',p:'24 839 ₽',w:'Ozon; сайт бренда 24 990',s:'45 × 70, AISI 304, 90 Вт, дисплей 30–60 °C, таймер до 24 ч.',pl:['дёшево, матовый никель PVD'],mi:['маленький — 70 в высоту','отзывов ноль'],
+  l:[['Wasserkraft','https://wasserkraft.ru/catalog/abens-abens-20th101-6bn-polotencesusitel-elektriceskij']]}],
+ out:[['AguaPro 50 × 80, сатин','14 797, гарантия 1 год, «на 60° греет до 43», вместо сатина пришёл хром'],['Сунержа Галант 4.1, сатин','36 225, гарантия 2 года'],['Raglo R350, сатин','34 093, китайский бренд'],['APEXTERMO Терра','21 252, бренд неизвестный'],['Breny, Secado','только вилка или подключение не в цвет']]},
+{id:'tumba',t:'Тумба с раковиной',note:'60 × 45, два ящика, верх раковины на 90 (решили 30.11), раковина без отверстия — смеситель из стены.',
+ items:[
+ {r:'take',img:'',n:'Тумба у мебельщика + раковина отдельно',p:'спросить у мебельщика',w:'тот же, что делает шкаф колонны и шкаф над инсталляцией',s:'Фасады как у шкафов, ширина 60, верх ровно 90. Раковина — керамическая мебельная 60 без отверстия под смеситель.',
+  pl:['одна линия фасадов по всей стене','ровно 90 — готовые напольные дают 84–85'],mi:['цены пока нет','раковину без отверстия ещё надо подобрать'],l:[]},
+ {r:'alt',img:'',n:'Teymi Laina 60, светлый дуб',p:'17 741 ₽',w:'Ozon с картой; Лемана 19 686',s:'60,3 × 46, два ящика, керамическая раковина Ritta 60. Верх ≈ 85.',pl:['светлый дуб, два ящика, керамика','дёшево'],mi:['верх 85, а не 90','в раковине отверстие под смеситель — ставить заглушку','влагостойкость не указана'],
+  l:[['Ozon','https://www.ozon.ru/product/tumba-napolnaya-s-rakovinoy-dlya-vannoy-60-sm-teymi-laina-dub-svetlyy-rakovina-ritta-60-f16048-3683445620/']]},
+ {r:'var',img:'aquaton-freziya',n:'Aquaton Фрезия 60 + раковина Лаки 60',p:'35 480 ₽',w:'aquaton.ru',s:'58,4 × 43,8, белая матовая, верх 83,7. Раковина — литьевой мрамор.',pl:['рифлёный фасад, влагостойкая плита'],mi:['белая, не дуб','верх 83,7','раковина не керамика'],
+  l:[['Aquaton','https://aquaton.ru/catalog/mebel-dlya-vannoy/tumby/tumba-pod-rakovinu-aquaton-freziya-60-napolnaya-2-yashchika-1a298301a82b0/']]},
+ {r:'var',img:'',n:'Aquanet Нота New 60, дуб светлый',p:'23 809 ₽',w:'aquanet.ru (на Ozon 35 036)',s:'57 × 47,2, влагостойкая плита, доводчики. Раковина — литьевой мрамор.',pl:['доводчики, влагостойкая'],mi:['раковина не керамика','высота с раковиной не указана'],
+  l:[['Aquanet','https://www.aquanet.ru/product/tumba_pod_rakovinu_aquanet_nota_new_60_dub_svetlyy_1/']]}],
+ out:[['Am.pm Gem 60','белый глянец, глубина 42'],['Misty Крафт','один ящик, глубина 35'],['Aquanet Nova Lite','только подвесная']]}
+];
+const ph=(x,cls)=>x.img?`<div class="ph"><img src="img/${esc(x.img)}.jpg" alt="${esc(x.n)}" loading="lazy"></div>`:'';
+const list=(a,c)=>a.length?`<ul class="${c}">${a.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`:'';
+const links=x=>x.l.length?`<div class="links">${x.l.map(([t,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</div>`:'';
+const body=x=>`<span class="role ${R[x.r][1]}">${R[x.r][0]}</span><h4>${esc(x.n)}</h4><div class="price">${esc(x.p)}</div><div class="where">${esc(x.w)}</div><p class="spec">${esc(x.s)}</p><div class="pm"><div class="p">${list(x.pl,'p')}</div><div class="m">${list(x.mi,'m')}</div></div>${links(x)}`;
+const pick=x=>`<article class="pick${x.img?'':' noimg'}">${x.img?`<div class="ph${x.img2?' two':''}"><img src="img/${esc(x.img)}.jpg" alt="${esc(x.n)}">${x.img2?`<img src="img/${esc(x.img2)}.jpg" alt="">`:''}</div>`:''}<div class="tx">${body(x)}</div></article>`;
+const card=x=>`<article class="c ${x.r==='alt'||x.r==='matte'?'alt':''}">${ph(x)}<div class="tx">${body(x)}</div></article>`;
+document.getElementById('cats').innerHTML=C.map(c=>{const [first,...rest]=c.items;return `<section class="cat band" id="${c.id}"><div class="wrap"><div class="head"><h2>${esc(c.t)}</h2></div><p class="note">${esc(c.note)}</p>${pick(first)}<div class="grid">${rest.map(card).join('')}</div>${c.out.length?`<div class="out"><h3>Отсеяли</h3><ul>${c.out.map(([a,b])=>`<li><b>${esc(a)}</b> — ${esc(b)}</li>`).join('')}</ul></div>`:''}</div></section>`}).join('');
+document.getElementById('nav').innerHTML=C.map(c=>`<a href="#${c.id}">${esc(c.t)}</a>`).join('')+'<a href="#net">Чего не видели</a>';
+const S=[['ediss-elina','Ванна'],['wk-h003m','Унитаз'],['boheme-464','Смеситель'],['terminus-avrora-nb','Полотенцесушитель']];
+document.getElementById('shelf').innerHTML=S.map(([i,t])=>`<figure><img src="img/${i}.jpg" alt="${t}"><figcaption>${t}</figcaption></figure>`).join('');
+}
+</script>
+</body>
+</html>
